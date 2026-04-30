@@ -27,8 +27,8 @@ hc keybind $Mod-Shift-q quit
 hc keybind $Mod-Shift-r reload
 hc keybind $Mod-w close
 hc keybind $Mod-Return spawn "${TERMINAL:-kitty}" # use your $TERMINAL with xterm as fallback
-hc keybind $Mod-d spawn dmenu_run -nb "#11111b" -nf "#bac2de" -sb "#bc774f" -fn LessPerfectDOSVGA
-
+hc keybind $Mod-d spawn dmenu_run -nb "#2d333f" -nf "#dde2eb" -sb "#8ebbba" -fn LessPerfectDOSVGA
+hc keybind $Mod-Shift-s spawn scrot
 
 
 # basic movement in tiling and floating mode
@@ -136,9 +136,9 @@ hc attr theme.title_when never
 hc attr theme.title_font 'Dejavu Sans:pixelsize=13'  # example using Xft
 # hc attr theme.title_font '-*-fixed-medium-r-*-*-13-*-*-*-*-*-*-*'
 hc attr theme.title_depth 3  # space below the title's baseline
-hc attr theme.active.color '#345F0Cef'
+hc attr theme.active.color '#8ebbba' #colore centro bordo finestra attiva
 hc attr theme.title_color '#ffffff'
-hc attr theme.normal.color '#323232dd'
+hc attr theme.normal.color '#2d333f' #colore bordo interno finestra inattiva
 hc attr theme.urgent.color '#7811A1dd'
 hc attr theme.tab_color '#1F1F1Fdd'
 hc attr theme.active.tab_color '#2B4F0Add'
@@ -151,9 +151,9 @@ hc attr theme.border_width 3
 hc attr theme.floating.border_width 4
 hc attr theme.floating.outer_width 1
 hc attr theme.floating.outer_color black
-hc attr theme.active.inner_color '#d18458'
+hc attr theme.active.inner_color '#8ebbba' #colore bordo interno finestra attiva
 hc attr theme.urgent.inner_color '#9A65B0'
-hc attr theme.normal.inner_color '#606060'
+hc attr theme.normal.inner_color '#2d333f' #colore bordo interno-esterno finestra inattiva
 # copy inner color to outer_color
 for state in active urgent normal ; do
     hc substitute C theme.${state}.inner_color \
