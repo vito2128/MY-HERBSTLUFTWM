@@ -27,7 +27,7 @@ hc keybind $Mod-Shift-q quit
 hc keybind $Mod-Shift-r reload
 hc keybind $Mod-w close
 hc keybind $Mod-Return spawn "${TERMINAL:-kitty}" # use your $TERMINAL with xterm as fallback
-hc keybind $Mod-d spawn dmenu_run -nb "#2d333f" -nf "#dde2eb" -sb "#8ebbba" -fn LessPerfectDOSVGA
+hc keybind $Mod-d spawn bemenu-run -c -W 0.3 -l 15 --border 2 --bdr "#ffffff" --fn "LessPerfectDOSVGA 30" -p "" --nb "#000000" --ab "#000000" --hb "#ffffff" --hf "#000000" --fb "#000000" --cf "#44f900" --ff "#44f900"
 hc keybind $Mod-Shift-s spawn scrot
 
 
