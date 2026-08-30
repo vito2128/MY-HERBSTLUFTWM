@@ -10,7 +10,17 @@ hc emit_hook reload
 
 #xsetroot -solid '#5A8E3A'
 herbstclient set_layout grid
-
+polybar &
+xfsettingsd &
+/usr/lib/xdg-desktop-portal &
+/usr/lib/xdg-desktop-portal-gtk &
+/usr/lib/xdg-desktop-portal-xapp &
+/usr/lib/mate-polkit/polkit-mate-authentication-agent-1 &
+waypaper --restore &
+#picom &
+compfy &
+xrdb -merge /home/vito/.Xdefaults &
+xsetroot -cursor_name left_ptr &
 
 
 
